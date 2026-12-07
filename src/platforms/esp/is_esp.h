@@ -49,7 +49,7 @@
     defined(CONFIG_IDF_TARGET_ESP32S3) || defined(CONFIG_IDF_TARGET_ESP32C2) || \
     defined(CONFIG_IDF_TARGET_ESP32C3) || defined(CONFIG_IDF_TARGET_ESP32C5) || \
     defined(CONFIG_IDF_TARGET_ESP32C6) || defined(CONFIG_IDF_TARGET_ESP32H2) || \
-    defined(CONFIG_IDF_TARGET_ESP32P4)
+    defined(CONFIG_IDF_TARGET_ESP32P4) || defined(CONFIG_IDF_TARGET_ESP32S31)
 #define FL_IS_ESP32
 #endif
 
@@ -110,7 +110,6 @@
 #endif
 
 // FL_IS_ESP_32S31 - ESP32-S31 (RISC-V, Arduino-ESP32 4.x / IDF 6)
-// aily patch: no classic ESP32 I2S peripheral; LEDs go through the RMT5 driver
 #if defined(CONFIG_IDF_TARGET_ESP32S31)
 #define FL_IS_ESP_32S31
 #endif
@@ -124,7 +123,7 @@
 #define FL_IS_ESP32_XTENSA
 #endif
 
-// FL_IS_ESP32_RISCV - ESP32 with RISC-V cores (ESP32-C2/C3/C5/C6/H2/P4)
+// FL_IS_ESP32_RISCV - ESP32 with RISC-V cores (ESP32-C2/C3/C5/C6/H2/P4/S31)
 #if defined(FL_IS_ESP32) && defined(CONFIG_IDF_TARGET_ARCH_RISCV)
 #define FL_IS_ESP32_RISCV
 #endif
